@@ -13,7 +13,7 @@ updates:
       spring:
         patterns:
           - "org.springframework.boot"
-          - "org.springframework.cloud"
+          - "org.springframework.cloud*"
       kotest:
         patterns:
           - "io.kotest"
