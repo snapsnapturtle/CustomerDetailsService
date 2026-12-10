@@ -36,7 +36,7 @@ dependencies {
 
     testImplementation("io.kotest:kotest-runner-junit5:6.2.7")
 	testImplementation("io.kotest:kotest-extensions-spring:6.2.7")
-	testImplementation("io.mockk:mockk:1.14.12")
+	testImplementation("io.mockk:mockk:1.14.13")
 	testImplementation("com.ninja-squad:springmockk:5.0.1")
     testImplementation("org.springframework.boot:spring-boot-starter-test") {
         exclude(group = "org.junit.vintage", module = "junit-vintage-engine")
