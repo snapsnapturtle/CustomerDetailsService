@@ -34,7 +34,7 @@ dependencies {
 
     runtimeOnly("com.h2database:h2")
 
-    testImplementation("io.kotest:kotest-runner-junit5:6.2.7")
+    testImplementation("io.kotest:kotest-runner-junit5:6.3.0")
 	testImplementation("io.kotest:kotest-extensions-spring:6.3.0")
 	testImplementation("io.mockk:mockk:1.14.13")
 	testImplementation("com.ninja-squad:springmockk:5.0.1")
